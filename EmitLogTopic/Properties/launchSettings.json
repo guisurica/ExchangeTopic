@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EmitLogTopic": {
+      "commandName": "Project",
+      "commandLineArgs": "*.*.rabbit \"quero saber de tudo sobre coelhos\""
+    }
+  }
+}
